@@ -281,7 +281,7 @@ ssh -CNg -L 6006:127.0.0.1:6006 root@ssh.intern-ai.org.cn -p 38374
 - 自由指令输入的图文写作能力： `浦语·灵笔2` 可以理解自由形式的图文指令输入，包括大纲、文章细节要求、参考图片等，为用户打造图文并貌的专属文章。生成的文章文采斐然，图文相得益彰，提供沉浸式的阅读体验。
 - 准确的图文问题解答能力：`浦语·灵笔2` 具有海量图文知识，可以准确的回复各种图文问答难题，在识别、感知、细节描述、视觉推理等能力上表现惊人。
 - 杰出的综合能力： `浦语·灵笔2-7B` 基于 `书生·浦语2-7B` 模型，在13项多模态评测中大幅领先同量级多模态模型，在其中6项评测中超过 `GPT-4V` 和 `Gemini Pro`。
-- ![[Pasted image 20240627150903.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/6.png)
 
 ### 5.2 **配置基础环境（开启 50% A100 权限后才可开启此章节）**
 
@@ -338,14 +338,14 @@ ssh -CNg -L 6006:127.0.0.1:6006 root@ssh.intern-ai.org.cn -p 38374
 
 再复制下方的密码，输入到 `password` 中，直接回车：
 打开 [http://127.0.0.1:6006](http://127.0.0.1:6006/) 实践效果如下图所示：
-![[Pasted image 20240627151014.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/6.png)
 
 
 部署截图
-![[Pasted image 20240628012758.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/7.png)
 
 运行截图
-![[Pasted image 20240628012909.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/8.png)
 
 
 
@@ -374,7 +374,7 @@ python /root/demo/InternLM-XComposer/examples/gradio_demo_chat.py  \
 ```
 
 实践效果如下图所示：
-![[Pasted image 20240627151036.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/9.png)
 
 作业截图
-![[Pasted image 20240628014735.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/10.png)
