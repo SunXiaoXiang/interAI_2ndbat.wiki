@@ -252,20 +252,22 @@ ssh -CNg -L 6006:127.0.0.1:6006 root@ssh.intern-ai.org.cn -p 38374
 
 再复制下方的密码，输入到 `password` 中，直接回车：
 
-打开 [http://127.0.0.1:6006](http://127.0.0.1:6006/) 后，（会有较长的加载时间）勾上数据分析，其他的选项不要选择，进行计算方面的 Demo 对话，即完成本章节实战。键入内容示例：
+打开 [http://127.0.0.1:6006](http://127.0.0.1:6006/) 后，（会有较长的加载时间）勾上数据分析，其他的选项不要选择，进行计算方面的 Demo 对话，即完成本章节实战。
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/3.png)
+
+键入内容示例：
 
 ```
 请解方程 2*X=1360 之中 X 的结果
 ```
-
-![[Pasted image 20240627150832.png]]
-
 部署情况
 
-![[Pasted image 20240628010830.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/4.png)
 
 简单运算测试
-![[Pasted image 20240628010807.png]]
+
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/5.png)
+
 ## 5 **实战：实践部署 `浦语·灵笔2` 模型（开启 50% A100 权限后才可开启此章节）**
 
 [](https://github.com/InternLM/Tutorial/blob/camp2/helloworld/hello_world.md#5-%E5%AE%9E%E6%88%98%E5%AE%9E%E8%B7%B5%E9%83%A8%E7%BD%B2-%E6%B5%A6%E8%AF%AD%E7%81%B5%E7%AC%942-%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%90%AF-50-a100-%E6%9D%83%E9%99%90%E5%90%8E%E6%89%8D%E5%8F%AF%E5%BC%80%E5%90%AF%E6%AD%A4%E7%AB%A0%E8%8A%82)
