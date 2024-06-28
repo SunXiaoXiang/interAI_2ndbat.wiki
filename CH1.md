@@ -52,8 +52,7 @@ Loss 分布显示二代比一代左移，表明二代比一代有更好的性能
 
 # 性能全方位提升
 
-在各个能力维度全面提升，在推理、数学、代码等方面的能力提升尤为显著，综合性能达到同量级开源模型的领先水平，在重点能力评测上InternLM2-Chat-20B甚至可以达到比肩ChatGPT的水平
-[![[Pasted image 20240525002314.png]]](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/1.png)
+在各个能力维度全面提升，在推理、数学、代码等方面的能力提升尤为显著，综合性能达到同量级开源模型的领先水平，在重点能力评测上InternLM2-Chat-20B甚至可以达到比肩ChatGPT的水平![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/1.png)
 
 从性能对比上看，无论是轻量级还是中量级，考试、语言和推理都很高评分，几乎满足日常使用，但是数学、代码等还是一般，仅30分左右。
 
@@ -72,15 +71,14 @@ Loss 分布显示二代比一代左移，表明二代比一代有更好的性能
 
 # 代码解释器：更上一层楼
 在典型的数学评测集GSM8K和MATH上，配合代码解释器，InternLM2可以进一步提升得分。其中对于难度更高的MATH数据集，借助代码解释器，精度从32.5提升到51.2，超过GPT-4的表现。
-[![[Pasted image 20240525003727.png]]](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/2.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/2.png)
 
 # 实用的数据分析功能
 
 可以上传表格，通过InterLM2来完成数据的分析，并完成数据预测或趋势分析。
 
 # 从模型到应用
-[
-![[Pasted image 20240525004137.png]]](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/1.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/1/3.png)
 
 # 书生浦语全链条开源开放体系
 1. 数据（书生 万卷， 2TB数据，涵盖多种模态和任务）
