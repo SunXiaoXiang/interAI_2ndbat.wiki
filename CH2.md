@@ -173,7 +173,7 @@ streamlit run /root/Tutorial/helloworld/bajie_chat.py --server.address 127.0.0.1
 
 效果图如下：
 
-![[Pasted image 20240628101105.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/2.png)
 
 ## **实战：使用 `Lagent` 运行 `InternLM2-Chat-7B` 模型（开启 30% A100 权限后才可开启此章节）**
 
