@@ -338,14 +338,14 @@ ssh -CNg -L 6006:127.0.0.1:6006 root@ssh.intern-ai.org.cn -p 38374
 
 再复制下方的密码，输入到 `password` 中，直接回车：
 打开 [http://127.0.0.1:6006](http://127.0.0.1:6006/) 实践效果如下图所示：
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/6.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/7.png)
 
 
 部署截图
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/7.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/8.png)
 
 运行截图
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/8.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/9.png)
 
 
 
@@ -374,7 +374,7 @@ python /root/demo/InternLM-XComposer/examples/gradio_demo_chat.py  \
 ```
 
 实践效果如下图所示：
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/9.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/10.png)
 
 作业截图
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/10.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/11.png)
