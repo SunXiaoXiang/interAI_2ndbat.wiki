@@ -356,7 +356,7 @@ RAG 技术的优势就是非参数化的模型调优，这里使用的仍然是�
 ### 作业 （使用茴香豆搭建RAG助手）
 
  按照教程修改配置文件
- ![[Pasted image 20240628122912.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/18.png)
 
 创建知识库
 添加问题到接受问题示范中
@@ -405,7 +405,7 @@ find ./workdir -type f
 ```
 
 看下workdir下的文件
-![[Pasted image 20240628123648.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/19.png)
 
 运行茴香豆知识助手
 我们已经提取了知识库特征，并创建了对应的向量数据库。测试一下效果：
@@ -426,9 +426,9 @@ queries = ["huixiangdou 是什么？", "茴香豆怎么部署到微信群", "今
 ```
 
 效果比对
-![[Pasted image 20240628124225.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/20.png)
 
-![[Pasted image 20240628124233.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/21.png)
 
 退出茴香豆的环境，回到**`InternLM2-Chat-1.8B`**模型中看下：
 
@@ -436,14 +436,14 @@ queries = ["huixiangdou 是什么？", "茴香豆怎么部署到微信群", "今
 conda activate demopython /root/demo/cli_demo.py
 ```
 
-![[Pasted image 20240628124301.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/22.png)
 
 基础模型并不知道额外的茴香豆知识，而茴香豆助手可以根据上传的数据库生成准确的答案。
 
 ## 在茴香豆Web版创建自己领域的知识问答助手
 
-![[Pasted image 20240628124401.png]]
-![[Pasted image 20240628124525.png]]
-![[Pasted image 20240628124533.png]]
-![[Pasted image 20240628124547.png]]
-![[Pasted image 20240628124555.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/23.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/24.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/25.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/26.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/27.png)
