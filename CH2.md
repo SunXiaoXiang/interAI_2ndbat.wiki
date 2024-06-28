@@ -115,9 +115,7 @@ python /root/demo/cli_demo.py
 ```shell
 请创作一个300字的小故事
 ```
-
-
-![[Pasted image 20240627225853.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/2/1.png)
 
 
 ##  **实战：部署实战营优秀作品 `八戒-Chat-1.8B` 模型**
