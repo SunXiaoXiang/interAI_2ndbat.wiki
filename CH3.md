@@ -33,12 +33,12 @@ generation生成：将检索到的内容和原始问题一起作为提示（prom
 向量表示的优化：使用更好的编码、预训练模型等区句子嵌入或段落嵌入，直接关系到RAG的好坏。
 
 ### RAG工作流程示例
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/5.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/6.png)
 
 RAG的手段是，不断更新数据库，更好地回答问题
 
 ### RAG发展进程
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/6.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/7.png)
 
 ### RAG常见优化方法
 1. 嵌入优化embadding optimization：结合稀疏编码器、密集检索器来增强嵌入的性能
@@ -50,7 +50,7 @@ RAG的手段是，不断更新数据库，更好地回答问题
 
 3种检索优化方法：迭代检索 iterative retrieval、递归检索recursive retrieval、自适应检索adaptive retrieval
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/7.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/8.png)
 
 
 ### RAG对比微调
@@ -72,13 +72,13 @@ Fine-tuning
 2. 优势:模型性能针对特定任务优化。
 3. 局限:需要大量的标注数据，且对新任务的适应性较差。
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/8.png)
-
 ![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/9.png)
+
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/10.png)
 
 ### 如何评价RAG技术
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/10.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/11.png)
 
 现有RAG模型的评估主要强调三个主要质量分数和四个基本能力，它们共同决定了RAG模型的两个主要目标的评估:检索和生成。
 质量分数：上下文相关性（Context Relevance）、答案真实性（Answer Faithfulness）和答案相关性（Answer Relevance）。
@@ -86,12 +86,12 @@ Fine-tuning
 
 ### RAG总结
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/11.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/12.png)
 
 
 ## 茴香豆介绍
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/12.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/13.png)
 
 ### 简介
 茴香豆是基于大语言模型的领域知识助手，为群用户提供及时准确的技术支持和自动化问答服务，应用了RAG技术，无需训练任何模型，就可获得特定知识领域的复杂查询。
@@ -99,12 +99,12 @@ Fine-tuning
 应用场景：智能客服，当群聊过多影响工作效率时，茴香豆可以提供自动化的问答支持，帮助维护者减轻负担
 
 #### 核心特性
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/13.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/14.png)
 
 可以本地部署，聊天信息不上传，保障用户安全
 
 #### 构建
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/14.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/15.png)
 
 茴香豆构建分为4个部分：
 
@@ -116,14 +116,14 @@ Fine-tuning
 
 #### 工作流
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/15.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/16.png)
 
 工作流分为三个部分：预处理（preprocess）、拒答工作流（rejection pipeline）、应答工作流（response pipeline）
 1. 预处理（preprocess）:将用户的输入转化为合适的问询，进入拒答工作流
 2. 拒答工作流（rejection pipeline）：对问题本身的分析与数据库中示例问题比较，来给出问题相关性（LLM scoring）的得分，来判断该问题是否要进入回答环节，如果确认是要回答的问题，就进入应答流程。我们通过调整LLM scoring的阈值，来设定回答助手是话痨还是话少
 3. 应答工作流（response pipeline）：大模型生成回答返回给用户
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/16.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/3/17.png)
 
 完整工作流包括
 
