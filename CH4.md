@@ -7,7 +7,7 @@ XTuner 一个大语言模型&多模态模型微调工具箱。_由_ _MMRazor_ _�
 
 ### XTuner 运行原理
 
-![[Pasted image 20240628134202.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/4/1.png)
 
 1. **环境安装**：假如我们想要用 XTuner 这款简单易上手的微调工具包来对模型进行微调的话，那我们最最最先开始的第一步必然就是安装XTuner！安装基础的工具是一切的前提，只有安装了 XTuner 在我们本地后我们才能够去思考说具体怎么操作。
     
