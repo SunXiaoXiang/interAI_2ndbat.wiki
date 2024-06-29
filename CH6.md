@@ -647,9 +647,9 @@ lmdeploy serve api_server /root/share/new_models/Shanghai_AI_Laboratory/internlm
                             --cache-max-entry-count 0.1
 ```
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/6.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/5.png)
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/7.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/6.png)
 
 运行客户端
 
@@ -659,7 +659,7 @@ cd /root/agent/lagent/examples
 streamlit run internlm2_agent_web_demo.py --server.address 127.0.0.1 --server.port 7860
 ```
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/8.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/7.png)
 加入端口映射
 
 ```Go
@@ -667,10 +667,10 @@ ssh -CNg -L 7860:127.0.0.1:7860 -L 23333:127.0.0.1:23333 root@ssh.intern-ai.org.
 ```
 
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/9.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/8.png)
 
 创建自定义工具，天气查询结果
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/10.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/9.png)
 
 
 
@@ -726,10 +726,12 @@ cv2.imwrite('/root/agent/road_detection_direct.jpg', image)
 python /root/agent/direct_use.py
 ```
 
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/10.png)
+
 ![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/11.png)
 
-![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/12.png)
 
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/12.png)
 
 ![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/6/13.png)
 
