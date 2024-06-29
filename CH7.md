@@ -16,7 +16,7 @@
 - 对话模型：一般是在的基座模型的基础上，经过指令微调或人类偏好对齐获得的模型（如OpenAI的ChatGPT、上海人工智能实验室的书生·浦语），能理解人类指令，具有较强的对话能力。
 - 工具架构
 
-![[Pasted image 20240629202943.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/1.png)
 - 模型层：大模型评测所涉及的主要模型种类，OpenCompass 以基座模型和对话模型作为重点评测对象。
 - 能力层：OpenCompass 从本方案从通用能力和特色能力两个方面来进行评测维度设计。在模型通用能力方面，从语言、知识、理解、推理、安全等多个能力维度进行评测。在特色能力方面，从长文本、代码、工具、知识增强等维度进行评测。
 - 方法层：OpenCompass 采用客观评测与主观评测两种评测方式。客观评测能便捷地评估模型在具有确定答案（如选择，填空，封闭式问答等）的任务上的能力，主观评测能评估用户对模型回复的真实满意度，OpenCompass 采用基于模型辅助的主观评测和基于人类反馈的主观评测两种方式。
@@ -42,7 +42,7 @@ OpenCompass 采取客观评测与主观评测相结合的方法。针对具有�
 
 ## 快速开始
 
-![[Pasted image 20240629203054.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/2.png)
 ### 概览
 
 在 OpenCompass 中评估一个模型通常包括以下几个阶段：配置 -> 推理 -> 评估 -> 可视化。
@@ -343,7 +343,7 @@ unzip OpenCompassData-core-20231110.zip
 pip install protobuf
 export MKL_SERVICE_FORCE_INTEL=1
 ```
-![[Pasted image 20240629203609.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/3.png)
 运行
 
 ```python
@@ -360,8 +360,8 @@ python run.py
 --debug
 ```
 
-![[Pasted image 20240629203635.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/4.png)
 
-![[Pasted image 20240629203644.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/5.png)
 
-![[Pasted image 20240629203655.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/7/6.png)
