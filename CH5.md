@@ -124,7 +124,7 @@ python /root/pipeline_transformer.py
 ```
 
 得到输出：
-![[Pasted image 20240629193153.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/1.png)
 
 记住这种感觉，一会儿体验一下LMDeploy的推理速度，感受一下对比~
 
@@ -258,7 +258,7 @@ lmdeploy lite -h
 在第二章和第三章，我们都是在本地直接推理大模型，这种方式成为本地部署。在生产环境下，我们有时会将大模型封装为API接口服务，供客户端访问。
 
 看下面一张架构图：
-![[Pasted image 20240629193652.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/2.png)
 从架构上把整个服务流程分成下面几个模块。
 
 - 模型推理/服务。主要提供模型本身的推理，一般来说可以和具体业务解耦，专注模型推理本身性能的优化。可以以模块、API等多种方式提供。
@@ -293,7 +293,7 @@ lmdeploy serve api_server -h
 
 你也可以直接打开`http://{host}:23333`查看接口的具体使用说明，如下图所示。
 
-![[Pasted image 20240629193753.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/3.png)
 
 注意，这一步由于Server在远程服务器上，所以本地需要做一下ssh转发才能直接访问。**在你本地打开一个cmd窗口**，输入命令如下：
 
@@ -321,7 +321,7 @@ lmdeploy serve api_client http://localhost:23333
 运行后，可以通过命令行窗口直接与模型对话：
 
 现在你使用的架构是这样的：
-![[Pasted image 20240629194002.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/4.png)
 
 ### 网页客户端连接API服务器
 
@@ -353,7 +353,7 @@ ssh -CNg -L 6006:127.0.0.1:6006 root@ssh.intern-ai.org.cn -p <你的ssh端口号
 
 现在你使用的架构是这样的：
 
-![[Pasted image 20240629194108.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/5.png)
 
 ## python代码集成
 
@@ -396,7 +396,7 @@ print(response)
 python /root/pipeline.py
 ```
 
-![[Pasted image 20240629194303.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/6.png)
 
 ### 向TuroboMind后端传递参数
 
@@ -429,7 +429,7 @@ python /root/pipeline_kv.py
 ```
 
 得到输出结果：
-![[Pasted image 20240629194316.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/7.png)
 
 ## 拓展
 
@@ -487,13 +487,13 @@ python /root/pipeline_llava.py
 ```
 
 得到输出结果：
-![[Pasted image 20240629194614.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/8.png)
 
 > **大意（来自百度翻译）**：一只老虎躺在草地上。老虎面对镜头，头微微向一侧倾斜，给人一种好奇或专注的表情。老虎在较浅的背景上有一种独特的深色条纹图案，这是该物种的特征。皮毛是橙色和黑色的混合，深色的条纹垂直向下延伸，浅色的皮毛出现在胸部和腹部。老虎的眼睛睁开，警觉，耳朵竖起，这表明它对周围环境很关注。背景是模糊的绿色区域，表明照片是在户外拍摄的，可能是在自然栖息地或野生动物保护区。这张图片是特写，聚焦于老虎的头部和上身，突出了老虎的特征和皮毛的纹理。照片中没有可见的文字或其他物体，照片的风格是自然的野生动物拍摄，旨在捕捉环境中的动物。
 
 由于官方的Llava模型对中文支持性不好，因此如果使用中文提示词，可能会得到出乎意料的结果，比如将提示词改为“请描述一下这张图片”，你可能会得到类似《印度鳄鱼》的回复。
 
-![[Pasted image 20240629194634.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/9.png)
 我们也可以通过Gradio来运行llava模型。新建python文件`gradio_llava.py`。
 
 ```shell
@@ -538,7 +538,7 @@ ssh -CNg -L 7860:127.0.0.1:7860 root@ssh.intern-ai.org.cn -p <你的ssh端口>
 
 然后就可以使用啦~
 
-![[Pasted image 20240629194657.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/10.png)
 
 ### 使用LMDeploy运行第三方大模型
 
@@ -617,7 +617,7 @@ python benchmark_transformer.py
 
 得到运行结果：
 
-![[Pasted image 20240629194817.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/11.png)
 可以看到，Transformer库的推理速度约为78.675 words/s，注意单位是words/s，不是token/s，word和token在数量上可以近似认为成线性关系。
 
 下面来测试一下LMDeploy的推理速度，新建python文件`benchmark_lmdeploy.py`，填入以下内容：
@@ -657,12 +657,12 @@ python benchmark_lmdeploy.py
 ```
 
 得到运行结果：
-![[Pasted image 20240629194853.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/12.png)
 可以看到，LMDeploy的推理速度约为473.690 words/s，是Transformer库的6倍。
 
 作业
 
 - 配置 LMDeploy 运行环境
 - 以命令行方式与 InternLM2-Chat-1.8B 模型对话
-![[Pasted image 20240629195152.png]]
-![[Pasted image 20240629195202.png]]
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/13.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/5/14.png)
