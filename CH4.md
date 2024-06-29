@@ -1330,7 +1330,6 @@ streamlit run /root/ft/web_demo/InternLM/chat/web_demo.py --server.address 127.0
 
 作业
 
-![[Pasted image 20240629191519.png]]
-在300轮的时候模型已经学会了在我问 “你是谁” 或者说 “请你介绍一下我自己” 的时候回答 “我是剑锋大佬的小助手，内在是上海AI实验室书生·浦语的1.8B大模型哦”。
-
-但是两者的不同是在询问 “你是我的小助手” 的这个问题上，300轮的时候是回答正确的，回答了 “是” ，但是在600轮的时候回答的还是 “我是剑锋大佬的小助手，内在是上海AI实验室书生·浦语的1.8B大模型哦” 这一段话。这表明模型在第一批次第600轮的时候已经出现严重的过拟合（即模型丢失了基础的能力，只会成为某一句话的复读机）现象了
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/4/3.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/4/4.png)
+![](https://github.com/SunXiaoXiang/interAI_2ndbat/blob/main/img/4/5.png)
